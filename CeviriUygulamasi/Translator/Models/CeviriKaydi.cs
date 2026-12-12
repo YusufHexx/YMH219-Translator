@@ -11,6 +11,9 @@ namespace Translator.Models
         public string KaynakDil { get; set; } = "";
         public string HedefDil { get; set; } = "";
 
+        public string KaynakDilKodu { get; set; } = "";
+        public string HedefDilKodu { get; set; } = "";
+
         public string GirilenMetin { get; set; } = "";
         public string CevrilenMetin { get; set; } = "";
 
