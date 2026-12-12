@@ -115,7 +115,7 @@ Varsayılan kayıt konumunun LocalAppData içinde olması, uygulama her derlendi
 ### 6. Hatalar
 
 ![Metin Girilmezse](screenshots/hata01.png)
-![Çeviri yapmadan seslendirilirse](screenshots/hata01.png)
+![Çeviri yapmadan seslendirilirse](screenshots/hata.png)
 ![İnternet bağlantısı yoksa ](screenshots/hata2.png)
 
 ## Bilinen Sınırlamalar ve Geliştirme Notları
